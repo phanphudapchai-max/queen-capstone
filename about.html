@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queen Discography | About &amp; Fan Wall</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="site-logo">QUEEN ARCHIVE</p>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="albums.html">Albums</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About &amp; Fan Wall</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>About This Archive &amp; Fan Wall</h1>
+
+    <section class="about-layout">
+      <div class="about-info">
+        <h2>Why Queen?</h2>
+        <p>Every member of Queen wrote multiple chart-topping singles, creating an unmatched musical range from stadium anthems to acoustic ballads. Even their square album covers remain iconic graphic design pieces.</p>
+        <p>Notice how this page maintains a <strong>sticky footer</strong> anchored cleanly to the bottom of the viewport regardless of window height.</p>
+      </div>
+
+      <div class="form-panel">
+        <h2>Recommend a Favorite Track</h2>
+        <form id="fan-form" novalidate>
+          <div class="form-group">
+            <label for="fan-name">Your Name (min 2 characters)</label>
+            <input type="text" id="fan-name" name="fan-name" placeholder="e.g., Freddie">
+          </div>
+
+          <div class="form-group">
+            <label for="fav-album">Favorite Album</label>
+            <select id="fav-album" name="fav-album">
+              <option value="">-- Choose an album --</option>
+              <option value="Queen II (1974)">Queen II (1974)</option>
+              <option value="Sheer Heart Attack (1974)">Sheer Heart Attack (1974)</option>
+              <option value="A Night at the Opera (1975)">A Night at the Opera (1975)</option>
+              <option value="A Day at the Races (1976)">A Day at the Races (1976)</option>
+              <option value="News of the World (1977)">News of the World (1977)</option>
+              <option value="Jazz (1978)">Jazz (1978)</option>
+              <option value="The Game (1980)">The Game (1980)</option>
+              <option value="Innuendo (1991)">Innuendo (1991)</option>
+              <option value="Made in Heaven (1995)">Made in Heaven (1995)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="fav-song">Favorite Song</label>
+            <input type="text" id="fav-song" name="fav-song" placeholder="e.g., Killer Queen">
+          </div>
+
+          <button type="submit" class="btn-primary">Post to Fan Wall</button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="wall-section" aria-labelledby="wall-heading">
+      <h2 id="wall-heading">Recent Fan Picks</h2>
+      <ul id="fan-wall-list" class="fan-wall-list">
+        <li><strong>Alex</strong> recommends <em>"Bohemian Rhapsody"</em> from A Night at the Opera (1975).</li>
+        <li><strong>Minh</strong> recommends <em>"Killer Queen"</em> from Sheer Heart Attack (1974).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Design for Everybody Capstone Project &bull; Built with HTML5, CSS3 &amp; JavaScript.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

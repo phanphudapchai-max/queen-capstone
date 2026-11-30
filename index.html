@@ -1,1 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queen Discography | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
 
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="site-logo">QUEEN ARCHIVE</p>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="albums.html">Albums</a></li>
+          <li><a href="about.html">About &amp; Fan Wall</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Iconic Studio Albums of Queen</h1>
+        <p>Formed in London in 1970, Queen blended hard rock, progressive arrangements, and operatic harmonies into one of the most recognizable catalogs in music history.</p>
+        <p>Explore nine landmark studio albums spanning three decades, browse by era, or share your favorite track on the Fan Wall.</p>
+        <a class="btn-primary" href="albums.html">Explore All 9 Albums</a>
+      </div>
+      <div class="hero-media">
+        <img src="images/a_night_at_the_opera.jpg" alt="A Night at the Opera album cover featuring the ornate Queen crest on a white background">
+      </div>
+    </section>
+
+    <section class="carousel-section" aria-labelledby="carousel-heading">
+      <h2 id="carousel-heading">Featured Album Carousel</h2>
+      <p class="section-intro">Use the Previous and Next buttons to inspect each album cover at your own pace (auto-advance is intentionally disabled for accessibility).</p>
+
+      <div class="carousel">
+        <button type="button" id="prev-btn" class="carousel-btn" aria-label="Previous album">&#10094; Prev</button>
+
+        <figure class="carousel-stage">
+          <img id="carousel-img" src="images/queen_ii.jpg" alt="Queen II album cover showing the four band members arranged in a diamond pose">
+          <figcaption id="carousel-caption">1 / 9 — Queen II (1974): Dark dramatic diamond portrait</figcaption>
+        </figure>
+
+        <button type="button" id="next-btn" class="carousel-btn" aria-label="Next album">Next &#10095;</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Design for Everybody Capstone Project &bull; Built with HTML5, CSS3 &amp; JavaScript.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

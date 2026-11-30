@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queen Discography | Albums</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="site-logo">QUEEN ARCHIVE</p>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="albums.html" class="active" aria-current="page">Albums</a></li>
+          <li><a href="about.html">About &amp; Fan Wall</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Nine Landmark Studio Albums</h1>
+    <p class="section-intro">Filter the collection by decade using custom JavaScript, or resize the browser to see the layout shift across 1, 2, and 3 columns.</p>
+
+    <div class="filter-bar" role="group" aria-label="Filter albums by decade">
+      <button type="button" class="filter-btn active" data-filter="all">All Eras (9)</button>
+      <button type="button" class="filter-btn" data-filter="1970s">1970s (6)</button>
+      <button type="button" class="filter-btn" data-filter="1980s">1980s (1)</button>
+      <button type="button" class="filter-btn" data-filter="1990s">1990s (2)</button>
+    </div>
+    <p id="filter-status" class="status-text" aria-live="polite">Showing all 9 albums.</p>
+
+    <div class="album-grid">
+      <figure class="album-card" data-era="1970s">
+        <img src="images/queen_ii.jpg" alt="Queen II album cover showing four band members in a diamond pose">
+        <figcaption><strong>Queen II</strong> (1974) &mdash; Seven Seas of Rhye</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1970s">
+        <img src="images/sheer_heart_attack.jpg" alt="Sheer Heart Attack album cover with a close-up portrait of the band">
+        <figcaption><strong>Sheer Heart Attack</strong> (1974) &mdash; Killer Queen</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1970s">
+        <img src="images/a_night_at_the_opera.jpg" alt="A Night at the Opera album cover with the Queen crest on white">
+        <figcaption><strong>A Night at the Opera</strong> (1975) &mdash; Bohemian Rhapsody</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1970s">
+        <img src="images/a_day_at_the_races.jpg" alt="A Day at the Races album cover with the Queen crest on black">
+        <figcaption><strong>A Day at the Races</strong> (1976) &mdash; Somebody to Love</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1970s">
+        <img src="images/news_of_the_world.jpg" alt="News of the World album cover illustrating a giant robot holding the band">
+        <figcaption><strong>News of the World</strong> (1977) &mdash; We Will Rock You</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1970s">
+        <img src="images/jazz.jpg" alt="Jazz album cover featuring bold concentric black and pink circles">
+        <figcaption><strong>Jazz</strong> (1978) &mdash; Don't Stop Me Now</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1980s">
+        <img src="images/the_game.jpg" alt="The Game album cover showing the band against a silver backdrop">
+        <figcaption><strong>The Game</strong> (1980) &mdash; Another One Bites the Dust</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1990s">
+        <img src="images/innuendo.jpg" alt="Innuendo album cover illustrating a jester juggling planets">
+        <figcaption><strong>Innuendo</strong> (1991) &mdash; The Show Must Go On</figcaption>
+      </figure>
+
+      <figure class="album-card" data-era="1990s">
+        <img src="images/made_in_heaven.jpg" alt="Made in Heaven album cover featuring Freddie Mercury statue by Lake Geneva">
+        <figcaption><strong>Made in Heaven</strong> (1995) &mdash; Too Much Love Will Kill You</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Design for Everybody Capstone Project &bull; Built with HTML5, CSS3 &amp; JavaScript.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
